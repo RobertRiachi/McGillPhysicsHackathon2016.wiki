@@ -1,3 +1,3 @@
 Welcome to the McGillPhysicsHackathon2016 wiki!
 
-![](http://imgur.com/a/LuZcB)
+![](http://i.imgur.com/1ImKdca.jpg)
